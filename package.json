@@ -1,0 +1,43 @@
+{
+  "name": "pi-inline-colors",
+  "version": "0.1.0",
+  "description": "Inline colored text in Pi's Markdown - style any word or badge with [color=orange]...[/color], preserving bold & italic.",
+  "author": "Antonio Vivace",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/avivace/pi-colors.git"
+  },
+  "bugs": {
+    "url": "https://github.com/avivace/pi-colors/issues"
+  },
+  "homepage": "https://github.com/avivace/pi-colors#readme",
+  "main": "src/index.ts",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "colors",
+    "ansi",
+    "markdown",
+    "tui"
+  ],
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts"
+  }
+}
